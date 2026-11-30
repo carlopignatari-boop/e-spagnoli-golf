@@ -7,15 +7,15 @@
       "circolo": "MODENA",
       "stbl": 27.0,
       "ags": 104.0,
-      "pcc": null,
-      "sd": null,
-      "sd_est": 28.3,
+      "pcc": 1.0,
+      "sd": 27.4,
+      "sd_est": null,
       "cr": 72.2,
       "sr": 127.0,
       "idxN": 20.2,
       "idxV": 20.2,
       "var": 0.0,
-      "pending": true,
+      "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/d678c791-0eec-f111-84e7-3833c5cc230b",
       "top8": false,
       "n": 1
@@ -137,7 +137,7 @@
       "var": -0.1,
       "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/820da15b-b1d3-f111-a05a-7c1e5211dc8f",
-      "top8": false,
+      "top8": true,
       "n": 7
     },
     {
@@ -399,37 +399,17 @@
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/bc8905e9-8099-f111-b8db-7c1e524eabf7",
       "top8": false,
       "n": 20
-    },
-    {
-      "data": "09/08/2026",
-      "buche": "18",
-      "gara": "TROFEO PARMIGIANO REGGIANO 2026 - 10^",
-      "circolo": "MODENA",
-      "stbl": 35.0,
-      "ags": 96.0,
-      "pcc": 0.0,
-      "sd": 22.0,
-      "sd_est": null,
-      "cr": 72.0,
-      "sr": 123.0,
-      "idxN": 21.5,
-      "idxV": 21.5,
-      "var": 0.0,
-      "pending": false,
-      "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/c406825f-f293-f111-8075-7c1e5285a3ef",
-      "top8": true,
-      "n": 21
     }
   ],
   "stats": {
     "n_best8": 8,
-    "avg_sd": 20.1,
+    "avg_sd": 20.2,
     "avg_stbl": 37.0,
     "best_sd": 18.3,
     "idx_fig": 20.2,
-    "theoretical_idx": 20.1
+    "theoretical_idx": 20.2
   },
-  "updated_at": "29/11/2026 19:31",
+  "updated_at": "30/11/2026 16:33",
   "hist": [
     {
       "d": "10/02/2021",
@@ -2847,6 +2827,12 @@
       "d": "28/11/2026",
       "sd": 19.4,
       "iv": 20.5,
+      "in": 20.2
+    },
+    {
+      "d": "29/11/2026",
+      "sd": 27.4,
+      "iv": 20.2,
       "in": 20.2
     }
   ]
