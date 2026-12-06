@@ -7,15 +7,15 @@
       "circolo": "MODENA",
       "stbl": 33.0,
       "ags": 98.0,
-      "pcc": null,
-      "sd": null,
-      "sd_est": 23.0,
+      "pcc": 0.0,
+      "sd": 23.0,
+      "sd_est": null,
       "cr": 72.2,
       "sr": 127.0,
-      "idxN": 20.2,
+      "idxN": 20.6,
       "idxV": 20.2,
-      "var": 0.0,
-      "pending": true,
+      "var": 0.4,
+      "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/fb297df1-c5f0-f111-84eb-6045bd89aa9a",
       "top8": false,
       "n": 1
@@ -197,7 +197,7 @@
       "var": 0.0,
       "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/d35c813d-9cc5-f111-aaad-7ced8d8bfeb7",
-      "top8": false,
+      "top8": true,
       "n": 10
     },
     {
@@ -399,37 +399,17 @@
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/b78a3e11-92a0-f111-b8dc-7c1e5228d506",
       "top8": false,
       "n": 20
-    },
-    {
-      "data": "21/08/2026",
-      "buche": "18",
-      "gara": "CALVISIUS & BELLAVISTA",
-      "circolo": "SAN DOMENICO - EGNAZIA",
-      "stbl": 40.0,
-      "ags": 92.0,
-      "pcc": 0.0,
-      "sd": 18.3,
-      "sd_est": null,
-      "cr": 71.3,
-      "sr": 128.0,
-      "idxN": 21.3,
-      "idxV": 21.5,
-      "var": -0.2,
-      "pending": false,
-      "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/8b2fab32-669d-f111-b8db-6045bd96fca1",
-      "top8": true,
-      "n": 21
     }
   ],
   "stats": {
     "n_best8": 8,
-    "avg_sd": 20.2,
-    "avg_stbl": 37.0,
-    "best_sd": 18.3,
-    "idx_fig": 20.2,
-    "theoretical_idx": 20.2
+    "avg_sd": 20.6,
+    "avg_stbl": 36.2,
+    "best_sd": 18.5,
+    "idx_fig": 20.6,
+    "theoretical_idx": 20.6
   },
-  "updated_at": "05/12/2026 19:29",
+  "updated_at": "06/12/2026 14:11",
   "hist": [
     {
       "d": "10/02/2021",
@@ -2860,6 +2840,12 @@
       "sd": 26.5,
       "iv": 20.2,
       "in": 20.2
+    },
+    {
+      "d": "05/12/2026",
+      "sd": 23.0,
+      "iv": 20.2,
+      "in": 20.6
     }
   ]
 }
