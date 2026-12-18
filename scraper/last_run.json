@@ -7,17 +7,17 @@
       "circolo": "MODENA",
       "stbl": 35.0,
       "ags": 96.0,
-      "pcc": null,
-      "sd": null,
-      "sd_est": 21.2,
+      "pcc": 0.0,
+      "sd": 21.2,
+      "sd_est": null,
       "cr": 72.2,
       "sr": 127.0,
-      "idxN": 20.6,
+      "idxN": 20.5,
       "idxV": 20.6,
-      "var": 0.0,
-      "pending": true,
+      "var": -0.1,
+      "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/9a6ebe6d-2dfa-f111-a2d0-3833c5c7b1fc",
-      "top8": false,
+      "top8": true,
       "n": 1
     },
     {
@@ -277,7 +277,7 @@
       "var": 0.0,
       "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/d35c813d-9cc5-f111-aaad-7ced8d8bfeb7",
-      "top8": true,
+      "top8": false,
       "n": 14
     },
     {
@@ -399,37 +399,17 @@
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/32acce7b-e0b1-f111-aaac-000d3aa9a289",
       "top8": false,
       "n": 20
-    },
-    {
-      "data": "10/09/2026",
-      "buche": "18",
-      "gara": "SLURP GELATERIA GOLF CUP",
-      "circolo": "MODENA",
-      "stbl": 32.0,
-      "ags": 100.0,
-      "pcc": 0.0,
-      "sd": 24.7,
-      "sd_est": null,
-      "cr": 72.2,
-      "sr": 127.0,
-      "idxN": 21.6,
-      "idxV": 21.3,
-      "var": 0.3,
-      "pending": false,
-      "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/78854c21-0fad-f111-aaac-7c1e5228da62",
-      "top8": false,
-      "n": 21
     }
   ],
   "stats": {
     "n_best8": 8,
-    "avg_sd": 20.6,
-    "avg_stbl": 36.2,
+    "avg_sd": 20.5,
+    "avg_stbl": 36.4,
     "best_sd": 18.5,
-    "idx_fig": 20.6,
-    "theoretical_idx": 20.6
+    "idx_fig": 20.5,
+    "theoretical_idx": 20.5
   },
-  "updated_at": "17/12/2026 17:19",
+  "updated_at": "18/12/2026 10:56",
   "hist": [
     {
       "d": "10/02/2021",
@@ -2884,6 +2864,12 @@
       "sd": 27.4,
       "iv": 20.6,
       "in": 20.6
+    },
+    {
+      "d": "17/12/2026",
+      "sd": 21.2,
+      "iv": 20.6,
+      "in": 20.5
     }
   ]
 }
